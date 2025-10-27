@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2</title>
+</head>
+<body>
+  <a href="index.html">Menu de ejercicios</a>
+  <p class="nota">Primer parrafo</p>
+  <p class="nota">Segundo parrafo</p>
+  <p class="nota">Tercer parrafo</p>
+  <input type="button" value="Cambiar color" onclick="cambiarColor();">
+
+  <script>
+    function cambiarColor() {
+      const elementos = document.getElementsByClassName('nota');
+      for (i = 0; i < elementos.length; i++) {
+        elementos[i].style.color = 'black';
+      }
+    }
+  </script>
+
+  <style>
+     a{
+    display: inline-block;
+    margin: 5px;
+    background-color: black;
+    padding: 5px;
+    border-radius: 20px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    color: beige;
+    }
+    body{
+      background-color: brown;
+    }
+    p{
+      color: beige;
+      margin: 5%;
+      font-size: 37px;
+    }
+    input{
+      color: beige;
+      background-color: black;
+    }
+  </style>
+</body>
+</html>
